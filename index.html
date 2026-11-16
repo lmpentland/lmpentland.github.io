@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Michael Pentland | Portfolio</title>
+  <meta name="description" content="Portfolio of Michael Pentland: data engineering, full-stack development, and Computer Science & Systems student at the University of Washington Tacoma.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Apply saved theme before paint to avoid a flash
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Navigation ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#home"><span class="brand-mark">LP</span> Michael Pentland</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== 1. Home / Introduction ===== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Data Engineer &middot; Full-Stack Developer &middot; CS Student</p>
+          <h1>Hi, I'm Michael Pentland.</h1>
+          <p class="tagline">I turn messy, real-world data into clean pipelines and clear decisions.</p>
+          <p class="lead">
+            I'm a Seattle-based technologist studying Computer Science &amp; Systems at the
+            University of Washington Tacoma. My work spans data architecture, data engineering,
+            and full-stack development, from cleaning global health data to building tools that automate the tedious parts.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View my projects</a>
+            <a class="btn btn-ghost" href="resume.pdf" target="_blank" rel="noopener">Download resume</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/img/profile.jpg" alt="Portrait of Michael Pentland" class="avatar" width="800" height="800">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. About Me ===== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="num">01</span> About Me</h2>
+        <div class="about-grid">
+          <div class="prose">
+            <p>
+              I'm a versatile tech professional with experience in data engineering, project
+              management, and full-stack development. Most recently I worked as a
+              <strong>Data Engineering Intern at Linksbridge</strong>, where I built and maintained
+              pipelines that ingest and clean global health data used to guide international health
+              objectives and spending decisions.
+            </p>
+            <p>
+              Before that, I founded and ran <strong>Emerald City Contracting</strong>, a residential
+              remodeling business. Running a company taught me how to manage projects end to end:
+              scoping, budgeting, coordinating with architects and inspectors, and delivering on
+              deadlines. I bring that same discipline to software.
+            </p>
+            <p>
+              What draws me to computing is leverage: a well-built pipeline or script can save
+              hundreds of hours and make data that was unusable trustworthy. My goal is to grow into
+              a data engineering or data architecture role where I can build systems that help
+              organizations make better decisions, especially in areas with real-world impact like
+              public health.
+            </p>
+          </div>
+          <aside class="card edu-card">
+            <h3>Education</h3>
+            <ul class="edu-list">
+              <li>
+                <span class="edu-school">University of Washington Tacoma</span>
+                <span class="edu-degree">B.A. Computer Science &amp; Systems</span>
+                <span class="edu-date">Sep 2026 &ndash; Jun 2028 (in progress)</span>
+              </li>
+              <li>
+                <span class="edu-school">Spokane Falls Community College</span>
+                <span class="edu-degree">A.A.S. Information Technology</span>
+                <span class="edu-date">Sep 2016 &ndash; Jun 2018 &middot; GPA 3.82</span>
+              </li>
+            </ul>
+            <h3>Activities</h3>
+            <ul class="tag-list">
+              <li>Phi Theta Kappa Honor Society</li>
+              <li>SFCC Cyber-Security Club</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. Projects (WIP: updated quarterly) ===== -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title"><span class="num">02</span> Projects</h2>
+        <p class="section-intro">Selected work. This section is a work in progress and is updated every quarter.</p>
+
+        <div class="project-grid">
+
+          <!-- Project 1 -->
+          <article class="card project">
+            <figure class="project-visual">
+              <img src="assets/img/polio-pipeline.svg" alt="Diagram: campaign Excel workbooks flow through a cleaning step into one combined dataset" loading="lazy">
+            </figure>
+            <div class="project-body">
+              <h3>Polio Budget Cleaner</h3>
+              <p>
+                A Python tool that cleans and standardizes budget data from polio vaccination
+                campaigns across Africa. It scans a folder of campaign Excel workbooks, extracts the
+                relevant round sheets, pulls metadata (country, province, campaign ID, exchange rate),
+                normalizes inconsistent cost categories, and merges everything into a single
+                analysis-ready dataset.
+              </p>
+              <ul class="tech" aria-label="Technologies used">
+                <li>Python</li><li>pandas</li><li>openpyxl</li><li>Tkinter</li><li>Regex</li>
+              </ul>
+              <details>
+                <summary>Challenges &amp; key learnings</summary>
+                <ul>
+                  <li>Source spreadsheets came from many teams with inconsistent layouts and category codes (numeric and lettered), so I wrote normalization rules that map them to one standard taxonomy.</li>
+                  <li>Some files had sensitivity labels or were locked, so I learned to fail gracefully and log excluded files instead of crashing the whole batch.</li>
+                  <li>Splitting the code into classes (<code>ExcelProcessor</code>, <code>DataForm</code>, <code>PolioCleaner</code>) made the pipeline much easier to extend.</li>
+                </ul>
+              </details>
+              <div class="project-links">
+                <a href="https://github.com/lmpentland/PolioBudgetCleaner" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+                  View on GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project">
+            <figure class="project-visual">
+              <img src="assets/img/portfolio-site.svg" alt="Illustration of this portfolio website shown on a desktop and a phone" loading="lazy">
+            </figure>
+            <div class="project-body">
+              <h3>Personal Portfolio Website</h3>
+              <p>
+                This site. A hand-built, responsive single-page portfolio hosted on GitHub Pages,
+                with sticky navigation, a mobile menu, light/dark themes, and an embedded resume,
+                built without frameworks or a build step.
+              </p>
+              <ul class="tech" aria-label="Technologies used">
+                <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Git</li><li>GitHub Pages</li>
+              </ul>
+              <details>
+                <summary>Challenges &amp; key learnings</summary>
+                <ul>
+                  <li>Designing mobile-first with CSS Grid and Flexbox so the layout works from phone to desktop.</li>
+                  <li>Supporting dark mode with CSS custom properties while respecting the visitor's system setting.</li>
+                  <li>Accessibility basics: semantic sections, a skip link, keyboard-friendly navigation, and alt text.</li>
+                </ul>
+              </details>
+              <div class="project-links">
+                <a href="https://github.com/lmpentland/lmpentland.github.io" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+                  View source
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: placeholder, replace next quarter -->
+          <article class="card project project-wip">
+            <figure class="project-visual">
+              <img src="assets/img/coming-soon.svg" alt="Placeholder graphic for an upcoming project" loading="lazy">
+            </figure>
+            <div class="project-body">
+              <span class="badge">Coming soon</span>
+              <h3>Next Project</h3>
+              <p>
+                My next project is in progress and will be added here next quarter, along with
+                the technologies used, a link to the repository, and what I learned building it.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/lmpentland" target="_blank" rel="noopener">See all repositories &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. Skills ===== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="num">03</span> Skills</h2>
+        <div class="skills-grid">
+          <div class="card skill-card">
+            <h3>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>
+              Languages
+            </h3>
+            <ul class="tag-list">
+              <li>Python</li><li>Java</li><li>SQL / MySQL</li><li>HTML / CSS</li>
+              <li>Bash</li><li>PowerShell</li><li>Visual Basic</li>
+            </ul>
+          </div>
+          <div class="card skill-card">
+            <h3>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+              Data &amp; Engineering
+            </h3>
+            <ul class="tag-list">
+              <li>Data Pipeline Orchestration</li><li>Database Management</li>
+              <li>Analytics &amp; Visualization</li><li>API Development &amp; Integration</li>
+              <li>Machine Learning &amp; AI</li><li>Scripting &amp; Automation</li>
+            </ul>
+          </div>
+          <div class="card skill-card">
+            <h3>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/></svg>
+              Systems &amp; Security
+            </h3>
+            <ul class="tag-list">
+              <li>Networking</li><li>Hosting &amp; Servers</li><li>Cybersecurity</li>
+              <li>SOC 2 Compliance</li><li>Website Development</li>
+            </ul>
+          </div>
+          <div class="card skill-card">
+            <h3>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>
+              Tools &amp; Libraries
+            </h3>
+            <ul class="tag-list">
+              <li>Git &amp; GitHub</li><li>IntelliJ IDEA</li><li>PyCharm</li><li>VS Code</li>
+              <li>pandas</li><li>openpyxl</li><li>Tkinter</li>
+            </ul>
+          </div>
+          <div class="card skill-card">
+            <h3>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 11l2 2 4-4"/></svg>
+              Professional
+            </h3>
+            <ul class="tag-list">
+              <li>Project Management</li><li>Training &amp; Mentorship</li>
+              <li>Client Relations</li><li>Team Leadership</li>
+            </ul>
+          </div>
+          <div class="card skill-card">
+            <h3>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg>
+              Honors &amp; Coursework
+            </h3>
+            <ul class="tag-list">
+              <li>Phi Theta Kappa Honor Society</li>
+              <li>A.A.S. Information Technology (GPA 3.82)</li>
+              <li>B.A. CS &amp; Systems coursework (in progress)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. Experience ===== -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title"><span class="num">04</span> Experience</h2>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">May 2024 &ndash; Sep 2024</span>
+              <span class="timeline-place">Seattle, WA</span>
+            </div>
+            <div class="card timeline-card">
+              <h3>Data Engineering Intern</h3>
+              <p class="org">Linksbridge</p>
+              <ul>
+                <li>Ingested, cleaned, and managed global health data from diverse sources to support critical decision-making in global health initiatives.</li>
+                <li>Developed and maintained data pipelines, automating regular ingestion tasks and establishing processes to streamline workflow.</li>
+                <li>Collaborated with the team to diagnose multi-system issues, implement feature enhancements, and maintain complex database structures.</li>
+                <li>Contributed to the analysis and presentation of data guiding international health objectives and spending strategies.</li>
+              </ul>
+              <p class="outcome"><strong>Outcome:</strong> Built the Polio Budget Cleaner to automate the standardization of multi-country campaign budget data.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">Mar 2021 &ndash; Dec 2023</span>
+              <span class="timeline-place">Seattle, WA</span>
+            </div>
+            <div class="card timeline-card">
+              <h3>Owner / Operator</h3>
+              <p class="org">Emerald City Contracting</p>
+              <ul>
+                <li>Founded and grew a contracting and remodeling company focused on home improvement and residential remodels.</li>
+                <li>Managed all business operations: project design, team management, client relations, and financial oversight.</li>
+                <li>Coordinated with architects, inspectors, and independent contractors to meet specifications, expectations, and timelines.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">2016 &ndash; 2018</span>
+              <span class="timeline-place">Spokane, WA</span>
+            </div>
+            <div class="card timeline-card">
+              <h3>Member</h3>
+              <p class="org">SFCC Cyber-Security Club</p>
+              <ul>
+                <li>Took part in the college's cybersecurity club while earning an A.A.S. in Information Technology.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== 6. Resume ===== -->
+    <section id="resume" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="num">05</span> Resume</h2>
+        <div class="resume-actions">
+          <a class="btn btn-primary" href="resume.pdf" target="_blank" rel="noopener">Open resume (PDF)</a>
+          <a class="btn btn-ghost" href="resume.pdf" download="Michael_Pentland_Resume.pdf">Download</a>
+        </div>
+        <div class="resume-embed card">
+          <object data="resume.pdf#view=FitH" type="application/pdf" aria-label="Embedded resume PDF">
+            <p class="resume-fallback">Your browser can't display the PDF here.
+              <a href="resume.pdf" target="_blank" rel="noopener">Open the resume instead.</a></p>
+          </object>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7. Contact ===== -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact">
+        <h2 class="section-title"><span class="num">06</span> Contact</h2>
+        <p class="section-intro">I'm open to internships, data engineering roles, and collaboration. The best way to reach me is email.</p>
+        <div class="contact-grid">
+          <a class="card contact-card" href="mailto:LMichaelPentland@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg>
+            <span class="contact-label">Email</span>
+            <span class="contact-value">LMichaelPentland@gmail.com</span>
+          </a>
+          <a class="card contact-card" href="https://github.com/lmpentland" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/lmpentland</span>
+          </a>
+          <a class="card contact-card" href="https://www.linkedin.com/in/lmichaelpentland/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">linkedin.com/in/lmichaelpentland</span>
+          </a>
+          <div class="card contact-card static">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <span class="contact-label">Location</span>
+            <span class="contact-value">Seattle, WA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Michael Pentland</p>
+      <a href="#home" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

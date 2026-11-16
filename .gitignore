@@ -1,7 +1,4 @@
-_site
-.bundle
+.idea/
+*.iml
 .DS_Store
-.jekyll-cache
-.jekyll-metadata
-.sass-cache
-Gemfile.lock
+Thumbs.db

@@ -1,30 +1,26 @@
-## You like and use this theme? Then support me. Just [paypal.me/PhlowMedia](https://www.paypal.me/PhlowMedia) :)
+# Michael Pentland — Portfolio
 
-## A Responsive Jekyll Theme: *Feeling Responsive*
+Source for my personal portfolio, live at **https://lmpentland.github.io**.
 
-Do you want to get to know *Feeling Responsive*? Have a look › <http://phlow.github.io/feeling-responsive/>.
+A hand-built, responsive single-page site (HTML, CSS, vanilla JavaScript) hosted on GitHub Pages. There's no build step: GitHub serves the files as they are.
 
-Documentation & Features › [documentation][1].
-License › https://github.com/Phlow/feeling-responsive/blob/gh-pages/LICENSE
+## Structure
 
-## Why use this theme?
+```
+index.html            Page content (Home, About, Projects, Skills, Experience, Resume, Contact)
+resume.pdf            Resume, linked and embedded on the page
+assets/css/style.css  Styles: light/dark theme tokens, layout, responsive rules
+assets/js/main.js     Mobile menu, theme toggle, active-section highlight
+assets/img/           Favicon and project visuals
+.nojekyll             Tells GitHub Pages to skip Jekyll processing
+```
 
-Feeling Responsive is heavily customizable.
+## Updating each quarter
 
-1. Language-Support :)
-2. Optimized for speed and it's responsive.
-3. Built on Foundation Framework.
-4. Six different Headers.
-5. Customizable navigation, footer,...
+- **Projects:** copy an `<article class="card project">` block in `index.html`, then edit the title, description, tech tags, learnings and link. Put screenshots in `assets/img/`.
+- **Resume:** replace `resume.pdf`, keeping the same file name.
+- **Photo:** replace `assets/img/profile.jpg` (square images work best).
 
-**[More ›][3]**
+## Preview locally
 
-
- [1]: http://phlow.github.io/feeling-responsive/documentation/
- [2]: https://github.com/Phlow/feeling-responsive/blob/gh-pages/LICENSE
- [3]: http://phlow.github.io/feeling-responsive/info/
- [4]: https://www.youtube.com/watch?v=rLS-BEvlEyY
- [5]: https://github.com/TWiStErRob
- [6]: https://phlow.github.io/feeling-responsive/changelog/
- [7]: http://phlow.github.io/feeling-responsive/
- [8]: http://phlow.github.io/simplicity/
+Open `index.html` in a browser, or run `python -m http.server` and visit http://localhost:8000.
