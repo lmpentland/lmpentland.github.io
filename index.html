@@ -129,14 +129,14 @@
           <!-- Project 1 -->
           <article class="card project">
             <figure class="project-visual">
-              <img src="assets/img/polio-pipeline.svg" alt="Diagram: campaign Excel workbooks flow through a cleaning step into one combined dataset" loading="lazy">
+              <img src="assets/img/polio-pipeline.svg" alt="Campaign Excel workbooks go through PolioCleaner and become one dataset. The cleaned data is loaded into a SQL database that feeds internal tools and our website. Power BI visualizations helped guide and sustain multiple vaccination campaigns." width="640" height="360" loading="lazy">
             </figure>
             <div class="project-body">
               <h3>Polio Budget Cleaner</h3>
               <p>
                 A Python tool that cleans and standardizes budget data from polio vaccination
                 campaigns across Africa. It scans a folder of campaign Excel workbooks, extracts the
-                relevant round sheets, pulls metadata (country, province, campaign ID, exchange rate),
+                relevant round sheets, pulls data (country, province, campaign ID, vaccination rates),
                 normalizes inconsistent cost categories, and merges everything into a single
                 analysis-ready dataset.
               </p>
@@ -148,10 +148,10 @@
                 <ul>
                   <li>Source spreadsheets came from many teams with inconsistent layouts and category codes (numeric and lettered), so I wrote normalization rules that map them to one standard taxonomy.</li>
                   <li>Some files had sensitivity labels or were locked, so I learned to fail gracefully and log excluded files instead of crashing the whole batch.</li>
-                  <li>Splitting the code into classes (<code>ExcelProcessor</code>, <code>DataForm</code>, <code>PolioCleaner</code>) made the pipeline much easier to extend.</li>
                 </ul>
               </details>
               <div class="project-links">
+                <a href="assets/img/polio-pipeline.svg">View full diagram <span aria-hidden="true">&rarr;</span></a>
                 <a href="https://github.com/lmpentland/PolioBudgetCleaner" target="_blank" rel="noopener">
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
                   View on GitHub
@@ -344,7 +344,7 @@
           <a class="btn btn-ghost" href="resume.pdf" download="Michael_Pentland_Resume.pdf">Download</a>
         </div>
         <div class="resume-embed card">
-          <object data="resume.pdf#view=FitH" type="application/pdf" aria-label="Embedded resume PDF">
+          <object data="resume.pdf" type="application/pdf" aria-label="Embedded resume PDF">
             <p class="resume-fallback">Your browser can't display the PDF here.
               <a href="resume.pdf" target="_blank" rel="noopener">Open the resume instead.</a></p>
           </object>
