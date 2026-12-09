@@ -1,29 +1,29 @@
 (function () {
   'use strict';
-  var root = document.documentElement;
+  const root = document.documentElement;
   root.classList.add('js');
 
   // ----- Footer year -----
-  var year = document.getElementById('year');
-  if (year) year.textContent = new Date().getFullYear();
+  const year = document.getElementById('year');
+  if (year) year.textContent = String(new Date().getFullYear());
 
   // ----- Theme toggle (remembers choice; defaults to system setting) -----
-  var themeBtn = document.querySelector('.theme-toggle');
+  const themeBtn = document.querySelector('.theme-toggle');
   function currentTheme() {
     if (root.dataset.theme) return root.dataset.theme;
     return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
   }
   if (themeBtn) {
     themeBtn.addEventListener('click', function () {
-      var next = currentTheme() === 'dark' ? 'light' : 'dark';
+      const next = currentTheme() === 'dark' ? 'light' : 'dark';
       root.dataset.theme = next;
       try { localStorage.setItem('theme', next); } catch (e) {}
     });
   }
 
   // ----- Mobile menu -----
-  var toggle = document.querySelector('.nav-toggle');
-  var links = document.getElementById('nav-links');
+  const toggle = document.querySelector('.nav-toggle');
+  const links = document.getElementById('nav-links');
   function closeMenu() {
     links.classList.remove('open');
     toggle.setAttribute('aria-expanded', 'false');
@@ -31,7 +31,7 @@
   }
   if (toggle && links) {
     toggle.addEventListener('click', function () {
-      var open = links.classList.toggle('open');
+      const open = links.classList.toggle('open');
       toggle.setAttribute('aria-expanded', String(open));
       toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     });
@@ -44,13 +44,13 @@
   }
 
   // ----- Highlight the nav link for the section in view -----
-  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
-  var sections = navAnchors
+  const navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+  const sections = navAnchors
     .map(function (a) { return document.querySelector(a.getAttribute('href')); })
     .filter(Boolean);
 
   if ('IntersectionObserver' in window) {
-    var spy = new IntersectionObserver(function (entries) {
+    const spy = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
         navAnchors.forEach(function (a) {
@@ -61,8 +61,8 @@
     sections.forEach(function (s) { spy.observe(s); });
 
     // ----- Gentle reveal on scroll -----
-    var revealables = document.querySelectorAll('.section-title, .card, .prose');
-    var reveal = new IntersectionObserver(function (entries) {
+    const revealables = document.querySelectorAll('.section-title, .card, .prose');
+    const reveal = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
           entry.target.classList.add('visible');

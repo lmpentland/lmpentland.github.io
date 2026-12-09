@@ -4,16 +4,20 @@
    ========================================================================== */
 
 :root {
-  --bg: #f7f8fa;
-  --bg-alt: #eef1f5;
-  --surface: #ffffff;
-  --text: #1a2230;
-  --text-muted: #5a6577;
-  --border: #dde2ea;
-  --accent: #0f766e;
-  --accent-strong: #0b5c56;
-  --accent-soft: #d5efec;
-  --shadow: 0 1px 2px rgba(16, 24, 40, .05), 0 4px 16px rgba(16, 24, 40, .06);
+  /* An initial value enables that theme's var() defaults. The other theme contributes only whitespace. */
+  --light-theme: initial;
+  --dark-theme: ;
+  --bg: var(--light-theme, #f7f8fa) var(--dark-theme, #0e131b);
+  --bg-alt: var(--light-theme, #eef1f5) var(--dark-theme, #131a24);
+  --surface: var(--light-theme, #ffffff) var(--dark-theme, #18202c);
+  --text: var(--light-theme, #1a2230) var(--dark-theme, #e6eaf0);
+  --text-muted: var(--light-theme, #5a6577) var(--dark-theme, #9aa5b5);
+  --border: var(--light-theme, #dde2ea) var(--dark-theme, #273142);
+  --accent: var(--light-theme, #0f766e) var(--dark-theme, #2dd4bf);
+  --accent-strong: var(--light-theme, #0b5c56) var(--dark-theme, #5eead4);
+  --accent-soft: var(--light-theme, #d5efec) var(--dark-theme, #123a37);
+  --shadow: 0 1px 2px var(--light-theme, rgba(16, 24, 40, .05)) var(--dark-theme, rgba(0, 0, 0, .3)),
+            0 4px 16px var(--light-theme, rgba(16, 24, 40, .06)) var(--dark-theme, rgba(0, 0, 0, .25));
   --radius: 14px;
   --max: 1100px;
   --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto;
@@ -23,30 +27,14 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0e131b;
-    --bg-alt: #131a24;
-    --surface: #18202c;
-    --text: #e6eaf0;
-    --text-muted: #9aa5b5;
-    --border: #273142;
-    --accent: #2dd4bf;
-    --accent-strong: #5eead4;
-    --accent-soft: #123a37;
-    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 4px 16px rgba(0, 0, 0, .25);
+    --light-theme: ;
+    --dark-theme: initial;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0e131b;
-  --bg-alt: #131a24;
-  --surface: #18202c;
-  --text: #e6eaf0;
-  --text-muted: #9aa5b5;
-  --border: #273142;
-  --accent: #2dd4bf;
-  --accent-strong: #5eead4;
-  --accent-soft: #123a37;
-  --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 4px 16px rgba(0, 0, 0, .25);
+  --light-theme: ;
+  --dark-theme: initial;
   color-scheme: dark;
 }
 
